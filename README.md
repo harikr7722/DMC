@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Solara DMC — Consumer Booking Engine
 
 An independent, full-stack **Destination Management Company (DMC) Consumer Booking Engine** unifying **Hotels**, **Transfers**, and **Activities & Attractions** in a single multi-category checkout journey with multi-supplier rate aggregation, product mapping, hierarchical pricing/markup rules, instant QR e-vouchers, and a Back-Office Admin Console.
@@ -56,3 +57,7 @@ npm run seed
 - `GET /api/vouchers/:code/html` — Printable QR E-Voucher
 - `POST/GET /api/support/tickets` — Customer support desk
 - `GET/POST/PATCH/DELETE /api/admin/*` — Back-office KPIs, markup rules, product mappings, suppliers, inventory, promo codes, bookings & cancellations
+=======
+# DMC
+Complete DMC model
+>>>>>>> cfb7656bb036fe5884b31e1d1734eca5f277cefe
